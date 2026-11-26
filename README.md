@@ -102,6 +102,7 @@ El temario se presenta completo como guía de estudio. **El código disponible a
 
 **En Python:** funciones con `def`, parámetros, valores de retorno e importación de módulos.
 
+📂 **[Explorar carpeta U5](./U5)**
 </details>
 
 > Los títulos y subtemas siguen el programa de estudios AED-1285 del TecNM. Los ejemplos de Python son una propuesta didáctica para abordar esas competencias.
