@@ -21,41 +21,23 @@ organizados en varios archivos.
 
 ## 📚 Índice de programas
 
-  -----------------------------------------------------------------------
-  Ejemplo                 Tema                    Archivo
-  ----------------------- ----------------------- -----------------------
-  01                      5.1 Declaración de      [`U5E1.py`](U5E1.py)
-                          funciones y             
-                          organización del código 
+| Ejemplo | Tema | Archivo |
+|---|---|---|
+| 01 | 5.1 Declaración de funciones y             
+organización del código | [`U5E1.py`](U5E1.py) |
+                           
 
-  02                      5.1 Creación e          [`U5E2.py`](U5E2.py)
-                          importación de módulos  
-                          propios                 
+  | Ejemplo | Tema | Archivo |
+|---|---|---|
+| 02 | 5.1 Creación e importación de módulos propios | [`U5E2.py`](U5E2.py) |
+| 03 | 5.1 Uso de módulos de la biblioteca estándar | [`U5E3.py`](U5E3.py) |
+| 04 | 5.2 Paso de argumentos posicionales y con nombre | [`U5E4.py`](U5E4.py) |
+| 05 | 5.2 Parámetros con valores predeterminados | [`U5E5.py`](U5E5.py) |
+| 06 | 5.2 Argumentos variables con `*args` | [`U5E6.py`](U5E6.py) |
+| 07 | 5.2 Argumentos variables con `**kwargs` | [`U5E7.py`](U5E7.py) |
+| 08 | 5.2 Desempaquetado de listas y diccionarios al llamar funciones | [`U5E8.py`](U5E8.py) |
+| 09 | 5.3 Implementación de un programa modular | [`U5E9.py`](U5E9.py) |    
 
-  03                      5.1 Uso de módulos de   [`U5E3.py`](U5E3.py)
-                          la biblioteca estándar  
-
-  04                      5.2 Paso de argumentos  [`U5E4.py`](U5E4.py)
-                          posicionales y con      
-                          nombre                  
-
-  05                      5.2 Parámetros con      [`U5E5.py`](U5E5.py)
-                          valores predeterminados 
-
-  06                      5.2 Argumentos          [`U5E6.py`](U5E6.py)
-                          variables con `*args`   
-
-  07                      5.2 Argumentos          [`U5E7.py`](U5E7.py)
-                          variables con           
-                          `**kwargs`              
-
-  08                      5.2 Desempaquetado de   [`U5E8.py`](U5E8.py)
-                          listas y diccionarios   
-                          al llamar funciones     
-
-  09                      5.3 Implementación de   [`U5E9.py`](U5E9.py)
-                          un programa modular     
-  -----------------------------------------------------------------------
 
 > **Nota:** El índice organiza los nueve archivos de la carpeta U5 de
 > acuerdo con la secuencia didáctica de la unidad. Ajusta los títulos de
