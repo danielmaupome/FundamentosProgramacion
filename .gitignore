@@ -1,5 +1,6 @@
 # Excluir proyecto de evaluación de la Unidad 4
 /U4/U4Proyecto.py
+/EDD
 
 # Excluir archivos temporales de Python
 __pycache__/

@@ -1,18 +1,12 @@
-# En este programa, voy a importar las funciones de
-# conversión de unidades que definí en el archivo U5E4.py.
-import U5E4
+# En el caso del ejemplo, el código tiene un nombre corto,
+# pero, ¿qué pasa cuando el nombre es más largo?
+# Supongamos que nuestro código se llamara Conversiones_SI_a_SMD.py
+# y que quisiéramos importar este código en otro archivo.
+# Definitivamente nos conviene usar los alias para acortar el nombre 
+# del código que estamos importando.
 
-# Ahora, voy a utilizar las funciones importadas para realizar
-# algunas conversiones de unidades. Por ejemplo, voy a convertir
-# pulgadas a centímetros, pies a metros y grados Fahrenheit a Celsius
-pulgadas = float(input("Ingrese la cantidad de pulgadas: "))
-centimetros = U5E4.pulgadas_a_centimetros(pulgadas)
-print(f"{pulgadas} pulgadas son {centimetros:.2f} centímetros.")
-
-pies = float(input("Ingrese la cantidad de pies: "))
-metros = U5E4.pies_a_metros(pies)
-print(f"{pies} pies son {metros:.2f} metros.")
-
-fahrenheit = float(input("Ingrese la cantidad de grados Fahrenheit: "))
-celsius = U5E4.fahrenheit_a_celsius(fahrenheit)
-print(f"{fahrenheit} grados Fahrenheit son {celsius:^5.2f}ºC.")
+import U5E3 as c # Llamaremos c al archivo U5E4
+libras = float(input("Ingresa cuantas libras convertiremos -->"))
+# En lugar de usar U5E4.metodo, usamos c.metodo 
+k = c.libras_a_kilogramos(libras)
+print(f"{libras}lb equivalen a {k:.2f}kg")

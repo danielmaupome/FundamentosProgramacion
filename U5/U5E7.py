@@ -1,19 +1,17 @@
-# Algo parecido a la sobrecarga de métodos la encontramos cuando
-# declaramos métodos con valores predeterminados. Supongamos que
-# nos encontramos trabajando en una tienda exclusiva, que nos 
-# permite otorgarle algún descuento a ciertos clientes.
-# crearemos un método llamado total_a_pagar, que recibirá dos atributos
-# uno es la cantidad y otro un descuento, el cual empezará con un valor de 1
+# Python permite recibir una cantidad variable de argumentos mediante *args.
+# Haremos una función promediar, que recibirá una cantidad de valores distinta.
 
-def total_a_pagar(cantidad, descto = 0):
-    return cantidad*(1-descto)
+def promediar(*calificaciones):
+    suma = 0
 
-cant_cte1 = float(input("Cantidad a pagar?"))
-des = input("Se otorga descuento [s/n]")
-if des == "s" or des == "si":
-    porc = float(input("Dame el porcentaje de descuento"))
-    cliente1 = total_a_pagar(cant_cte1, porc/100)
-else:
-    cliente1 = total_a_pagar(cant_cte1)
-print(f"El Cliente 1 pagará: ${cliente1:.2f}")
+    for calificacion in calificaciones:
+        suma += calificacion
 
+    promedio = suma / len(calificaciones)
+
+    return promedio
+
+
+print("Promedio 1:", promediar(80, 90))
+print("Promedio 2:", promediar(85, 90, 75))
+print("Promedio 3:", promediar(100, 90, 85, 95, 80))
